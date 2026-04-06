@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "publishDate": "2019-02-24",
+    "details": "Income support of ₹6,000 per year in three equal installments to small and marginal farmer families.",
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "id": 2,
+    "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "publishDate": "2016-02-18",
+    "details": "Crop insurance scheme providing financial support to farmers suffering crop loss/damage due to unforeseen events.",
+    "link": "https://pmfby.gov.in/"
+  },
+  {
+    "id": 3,
+    "title": "Kisan Credit Card (KCC)",
+    "publishDate": "1998-08-25",
+    "details": "Provides farmers with timely access to credit for their agricultural needs.",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "id": 4,
+    "title": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+    "publishDate": "2015-07-01",
+    "details": "Ensures access to means of irrigation to all agricultural farms to produce 'per drop more crop'.",
+    "link": "https://pmksy.gov.in/"
+  },
+  {
+    "id": 5,
+    "title": "Soil Health Card Scheme",
+    "publishDate": "2015-02-19",
+    "details": "Provides information on soil nutrient status and recommendations on appropriate dosage of nutrients for improving soil health and fertility.",
+    "link": "https://soilhealth.dac.gov.in/"
+  },
+  {
+    "id": 6,
+    "title": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "publishDate": "2015-04-01",
+    "details": "Promotes organic farming through adoption of organic village by cluster approach and PGS certification.",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "id": 7,
+    "title": "National Mission for Sustainable Agriculture (NMSA)",
+    "publishDate": "2014-06-01",
+    "details": "Promotes sustainable agriculture through climate change adaptation measures, water use efficiency, soil health management, etc.",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "id": 8,
+    "title": "Pradhan Mantri Kisan Maan Dhan Yojana (PM-KMY)",
+    "publishDate": "2019-09-12",
+    "details": "Provides pension to small and marginal farmers after the age of 60 years.",
+    "link": "https://maandhan.in/"
+  },
+  {
+    "id": 9,
+    "title": "National Agriculture Market (e-NAM)",
+    "publishDate": "2016-04-14",
+    "details": "Electronic trading platform for agricultural commodities to ensure better price discovery for farmers.",
+    "link": "https://enam.gov.in/"
+  },
+  {
+    "id": 10,
+    "title": "Mission for Integrated Development of Horticulture (MIDH)",
+    "publishDate": "2014-04-01",
+    "details": "Promotes holistic growth of horticulture sector including fruits, vegetables, root & tuber crops, etc.",
+    "link": "https://midh.gov.in/"
+  },
+  {
+    "id": 11,
+    "title": "Agriculture Infrastructure Fund",
+    "publishDate": "2020-07-08",
+    "details": "Financing facility for investment in post-harvest management infrastructure and community farming assets.",
+    "link": "https://agriinfra.dac.gov.in/"
+  },
+  {
+    "id": 12,
+    "title": "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "publishDate": "2007-08-01",
+    "details": "Ensures the preparation of agriculture plans for districts and states to incentivize states to increase public investment in agriculture.",
+    "link": "https://rkvy.nic.in/"
+  },
+  {
+    "id": 13,
+    "title": "National Food Security Mission (NFSM)",
+    "publishDate": "2007-10-01",
+    "details": "Aims to increase production of rice, wheat, pulses, coarse cereals and commercial crops through area expansion and productivity enhancement.",
+    "link": "https://www.nfsm.gov.in/"
+  },
+  {
+    "id": 14,
+    "title": "Sub-Mission on Agricultural Mechanization (SMAM)",
+    "publishDate": "2014-04-01",
+    "details": "Promotes farm mechanization and increases the reach of farm mechanization to small and marginal farmers.",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "id": 15,
+    "title": "Micro Irrigation Fund (MIF)",
+    "publishDate": "2019-05-01",
+    "details": "Facilitates states in mobilizing resources for expanding coverage of micro irrigation by taking up special and innovative projects.",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  }
+]

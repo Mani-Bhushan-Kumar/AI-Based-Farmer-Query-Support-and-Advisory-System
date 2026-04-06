@@ -1,0 +1,76 @@
+{
+  "cropPrices": [
+    { "crop": "Wheat", "price": 2200, "trend": "up", "category": "Cereal" },
+    { "crop": "Rice", "price": 1900, "trend": "down", "category": "Cereal" },
+    { "crop": "Maize", "price": 1600, "trend": "up", "category": "Cereal" },
+    { "crop": "Barley", "price": 1500, "trend": "up", "category": "Cereal" },
+    { "crop": "Oats", "price": 1400, "trend": "down", "category": "Cereal" },
+
+    { "crop": "Pigeon Pea", "price": 4800, "trend": "up", "category": "Pulse" },
+    { "crop": "Chickpea", "price": 5200, "trend": "up", "category": "Pulse" },
+    { "crop": "Lentil", "price": 4500, "trend": "down", "category": "Pulse" },
+    { "crop": "Black Gram", "price": 5000, "trend": "up", "category": "Pulse" },
+    { "crop": "Green Gram", "price": 4600, "trend": "down", "category": "Pulse" },
+
+    { "crop": "Potato", "price": 1800, "trend": "up", "category": "Vegetable" },
+    { "crop": "Onion", "price": 2000, "trend": "up", "category": "Vegetable" },
+    { "crop": "Tomato", "price": 1500, "trend": "down", "category": "Vegetable" },
+    { "crop": "Cabbage", "price": 1200, "trend": "up", "category": "Vegetable" },
+    { "crop": "Cauliflower", "price": 1300, "trend": "down", "category": "Vegetable" },
+    { "crop": "Spinach", "price": 1000, "trend": "up", "category": "Vegetable" },
+    { "crop": "Carrot", "price": 1400, "trend": "up", "category": "Vegetable" },
+    { "crop": "Brinjal", "price": 1600, "trend": "down", "category": "Vegetable" },
+    { "crop": "Peas", "price": 1700, "trend": "up", "category": "Vegetable" },
+
+    { "crop": "Banana", "price": 2500, "trend": "up", "category": "Fruit" },
+    { "crop": "Mango", "price": 6000, "trend": "down", "category": "Fruit" },
+    { "crop": "Apple", "price": 8000, "trend": "up", "category": "Fruit" },
+    { "crop": "Orange", "price": 4000, "trend": "down", "category": "Fruit" },
+    { "crop": "Grapes", "price": 5000, "trend": "up", "category": "Fruit" },
+    { "crop": "Papaya", "price": 3000, "trend": "down", "category": "Fruit" },
+    { "crop": "Guava", "price": 3500, "trend": "up", "category": "Fruit" },
+    { "crop": "Pineapple", "price": 4500, "trend": "down", "category": "Fruit" },
+
+    { "crop": "Groundnut", "price": 5500, "trend": "up", "category": "Oilseed" },
+    { "crop": "Mustard", "price": 4800, "trend": "up", "category": "Oilseed" },
+    { "crop": "Soybean", "price": 5200, "trend": "down", "category": "Oilseed" },
+    { "crop": "Sesame", "price": 6000, "trend": "up", "category": "Oilseed" },
+    { "crop": "Sunflower", "price": 5800, "trend": "down", "category": "Oilseed" },
+
+    { "crop": "Sugarcane", "price": 3200, "trend": "up", "category": "CashCrop" },
+    { "crop": "Cotton", "price": 6200, "trend": "down", "category": "CashCrop" },
+    { "crop": "Jute", "price": 4000, "trend": "up", "category": "CashCrop" },
+    { "crop": "Tobacco", "price": 9000, "trend": "down", "category": "CashCrop" }
+  ],
+
+  "inputPrices": [
+    { "name": "Fertilizer (Urea)", "price": 600 },
+    { "name": "Fertilizer (DAP)", "price": 1400 },
+    { "name": "Fertilizer (MOP)", "price": 1100 },
+    { "name": "Seeds (Hybrid Maize)", "price": 1200 },
+    { "name": "Seeds (Paddy)", "price": 1000 },
+    { "name": "Seeds (Vegetables)", "price": 1500 },
+    { "name": "Pesticide (Insecticide)", "price": 800 },
+    { "name": "Pesticide (Fungicide)", "price": 950 },
+    { "name": "Weedicides", "price": 700 },
+    { "name": "Irrigation (per acre)", "price": 500 },
+    { "name": "Tractor Hire (per hour)", "price": 800 },
+    { "name": "Labor (per day)", "price": 400 },
+    { "name": "Machinery (Combine Harvester rent)", "price": 3000 }
+  ],
+
+  "trendData": [
+    { "month": "Jan", "Wheat": 2200, "Rice": 1900, "Maize": 1600, "Barley": 1500, "Oats": 1400, "Pigeon Pea": 4800, "Chickpea": 5200, "Lentil": 4500, "Black Gram": 5000, "Green Gram": 4600, "Potato": 1800, "Onion": 2000, "Tomato": 1500, "Cabbage": 1200, "Cauliflower": 1300, "Spinach": 1000, "Carrot": 1400, "Brinjal": 1600, "Peas": 1700, "Banana": 2500, "Mango": 6000, "Apple": 8000, "Orange": 4000, "Grapes": 5000, "Papaya": 3000, "Guava": 3500, "Pineapple": 4500, "Groundnut": 5500, "Mustard": 4800, "Soybean": 5200, "Sesame": 6000, "Sunflower": 5800, "Sugarcane": 3200, "Cotton": 6200, "Jute": 4000, "Tobacco": 9000 },
+    { "month": "Feb", "Wheat": 2150, "Rice": 1880, "Maize": 1650, "Barley": 1480, "Oats": 1380, "Pigeon Pea": 4850, "Chickpea": 5250, "Lentil": 4450, "Black Gram": 5050, "Green Gram": 4580, "Potato": 1850, "Onion": 2050, "Tomato": 1480, "Cabbage": 1250, "Cauliflower": 1280, "Spinach": 1020, "Carrot": 1450, "Brinjal": 1580, "Peas": 1720, "Banana": 2550, "Mango": 5950, "Apple": 8100, "Orange": 3950, "Grapes": 5100, "Papaya": 2980, "Guava": 3550, "Pineapple": 4450, "Groundnut": 5550, "Mustard": 4850, "Soybean": 5150, "Sesame": 6050, "Sunflower": 5750, "Sugarcane": 3250, "Cotton": 6150, "Jute": 4050, "Tobacco": 8950 },
+    { "month": "Mar", "Wheat": 2200, "Rice": 1900, "Maize": 1700, "Barley": 1500, "Oats": 1400, "Pigeon Pea": 4900, "Chickpea": 5300, "Lentil": 4500, "Black Gram": 5100, "Green Gram": 4600, "Potato": 1900, "Onion": 2100, "Tomato": 1500, "Cabbage": 1300, "Cauliflower": 1300, "Spinach": 1050, "Carrot": 1500, "Brinjal": 1600, "Peas": 1750, "Banana": 2600, "Mango": 5900, "Apple": 8200, "Orange": 4000, "Grapes": 5200, "Papaya": 3000, "Guava": 3600, "Pineapple": 4500, "Groundnut": 5600, "Mustard": 4900, "Soybean": 5100, "Sesame": 6100, "Sunflower": 5700, "Sugarcane": 3300, "Cotton": 6100, "Jute": 4100, "Tobacco": 8900 },
+    { "month": "Apr", "Wheat": 2250, "Rice": 1920, "Maize": 1750, "Barley": 1520, "Oats": 1420, "Pigeon Pea": 4950, "Chickpea": 5350, "Lentil": 4550, "Black Gram": 5150, "Green Gram": 4620, "Potato": 1950, "Onion": 2150, "Tomato": 1520, "Cabbage": 1350, "Cauliflower": 1320, "Spinach": 1080, "Carrot": 1550, "Brinjal": 1620, "Peas": 1780, "Banana": 2650, "Mango": 5850, "Apple": 8300, "Orange": 4050, "Grapes": 5300, "Papaya": 3020, "Guava": 3650, "Pineapple": 4550, "Groundnut": 5650, "Mustard": 4950, "Soybean": 5050, "Sesame": 6150, "Sunflower": 5650, "Sugarcane": 3350, "Cotton": 6050, "Jute": 4150, "Tobacco": 8850 },
+    { "month": "May", "Wheat": 2300, "Rice": 1950, "Maize": 1800, "Barley": 1550, "Oats": 1450, "Pigeon Pea": 5000, "Chickpea": 5400, "Lentil": 4600, "Black Gram": 5200, "Green Gram": 4650, "Potato": 2000, "Onion": 2200, "Tomato": 1550, "Cabbage": 1400, "Cauliflower": 1350, "Spinach": 1100, "Carrot": 1600, "Brinjal": 1650, "Peas": 1800, "Banana": 2700, "Mango": 5800, "Apple": 8400, "Orange": 4100, "Grapes": 5400, "Papaya": 3050, "Guava": 3700, "Pineapple": 4600, "Groundnut": 5700, "Mustard": 5000, "Soybean": 5000, "Sesame": 6200, "Sunflower": 5600, "Sugarcane": 3400, "Cotton": 6000, "Jute": 4200, "Tobacco": 8800 },
+    { "month": "Jun", "Wheat": 2350, "Rice": 1980, "Maize": 1850, "Barley": 1580, "Oats": 1480, "Pigeon Pea": 5050, "Chickpea": 5450, "Lentil": 4650, "Black Gram": 5250, "Green Gram": 4680, "Potato": 2050, "Onion": 2250, "Tomato": 1580, "Cabbage": 1450, "Cauliflower": 1380, "Spinach": 1120, "Carrot": 1650, "Brinjal": 1680, "Peas": 1820, "Banana": 2750, "Mango": 5750, "Apple": 8500, "Orange": 4150, "Grapes": 5500, "Papaya": 3080, "Guava": 3750, "Pineapple": 4650, "Groundnut": 5750, "Mustard": 5050, "Soybean": 4950, "Sesame": 6250, "Sunflower": 5550, "Sugarcane": 3450, "Cotton": 5950, "Jute": 4250, "Tobacco": 8750 },
+    { "month": "Jul", "Wheat": 2400, "Rice": 2000, "Maize": 1900, "Barley": 1600, "Oats": 1500, "Pigeon Pea": 5100, "Chickpea": 5500, "Lentil": 4700, "Black Gram": 5300, "Green Gram": 4700, "Potato": 2100, "Onion": 2300, "Tomato": 1600, "Cabbage": 1500, "Cauliflower": 1400, "Spinach": 1150, "Carrot": 1700, "Brinjal": 1700, "Peas": 1850, "Banana": 2800, "Mango": 5700, "Apple": 8600, "Orange": 4200, "Grapes": 5600, "Papaya": 3100, "Guava": 3800, "Pineapple": 4700, "Groundnut": 5800, "Mustard": 5100, "Soybean": 4900, "Sesame": 6300, "Sunflower": 5500, "Sugarcane": 3500, "Cotton": 5900, "Jute": 4300, "Tobacco": 8700 },
+    { "month": "Aug", "Wheat": 2450, "Rice": 2020, "Maize": 1950, "Barley": 1620, "Oats": 1520, "Pigeon Pea": 5150, "Chickpea": 5550, "Lentil": 4750, "Black Gram": 5350, "Green Gram": 4720, "Potato": 2150, "Onion": 2350, "Tomato": 1620, "Cabbage": 1550, "Cauliflower": 1420, "Spinach": 1180, "Carrot": 1750, "Brinjal": 1720, "Peas": 1880, "Banana": 2850, "Mango": 5650, "Apple": 8700, "Orange": 4250, "Grapes": 5700, "Papaya": 3120, "Guava": 3850, "Pineapple": 4750, "Groundnut": 5850, "Mustard": 5150, "Soybean": 4850, "Sesame": 6350, "Sunflower": 5450, "Sugarcane": 3550, "Cotton": 5850, "Jute": 4350, "Tobacco": 8650 },
+    { "month": "Sep", "Wheat": 2500, "Rice": 2050, "Maize": 2000, "Barley": 1650, "Oats": 1550, "Pigeon Pea": 5200, "Chickpea": 5600, "Lentil": 4800, "Black Gram": 5400, "Green Gram": 4750, "Potato": 2200, "Onion": 2400, "Tomato": 1650, "Cabbage": 1600, "Cauliflower": 1450, "Spinach": 1200, "Carrot": 1800, "Brinjal": 1750, "Peas": 1900, "Banana": 2900, "Mango": 5600, "Apple": 8800, "Orange": 4300, "Grapes": 5800, "Papaya": 3150, "Guava": 3900, "Pineapple": 4800, "Groundnut": 5900, "Mustard": 5200, "Soybean": 4800, "Sesame": 6400, "Sunflower": 5400, "Sugarcane": 3600, "Cotton": 5800, "Jute": 4400, "Tobacco": 8600 },
+    { "month": "Oct", "Wheat": 2550, "Rice": 2080, "Maize": 2050, "Barley": 1680, "Oats": 1580, "Pigeon Pea": 5250, "Chickpea": 5650, "Lentil": 4850, "Black Gram": 5450, "Green Gram": 4780, "Potato": 2250, "Onion": 2450, "Tomato": 1680, "Cabbage": 1650, "Cauliflower": 1480, "Spinach": 1220, "Carrot": 1850, "Brinjal": 1780, "Peas": 1920, "Banana": 2950, "Mango": 5550, "Apple": 8900, "Orange": 4350, "Grapes": 5900, "Papaya": 3180, "Guava": 3950, "Pineapple": 4850, "Groundnut": 5950, "Mustard": 5250, "Soybean": 4750, "Sesame": 6450, "Sunflower": 5350, "Sugarcane": 3650, "Cotton": 5750, "Jute": 4450, "Tobacco": 8550 },
+    { "month": "Nov", "Wheat": 2600, "Rice": 2100, "Maize": 2100, "Barley": 1700, "Oats": 1600, "Pigeon Pea": 5300, "Chickpea": 5700, "Lentil": 4900, "Black Gram": 5500, "Green Gram": 4800, "Potato": 2300, "Onion": 2500, "Tomato": 1700, "Cabbage": 1700, "Cauliflower": 1500, "Spinach": 1250, "Carrot": 1900, "Brinjal": 1800, "Peas": 1950, "Banana": 3000, "Mango": 5500, "Apple": 9000, "Orange": 4400, "Grapes": 6000, "Papaya": 3200, "Guava": 4000, "Pineapple": 4900, "Groundnut": 6000, "Mustard": 5300, "Soybean": 4700, "Sesame": 6500, "Sunflower": 5300, "Sugarcane": 3700, "Cotton": 5700, "Jute": 4500, "Tobacco": 8500 },
+    { "month": "Dec", "Wheat": 2650, "Rice": 2120, "Maize": 2150, "Barley": 1720, "Oats": 1620, "Pigeon Pea": 5350, "Chickpea": 5750, "Lentil": 4950, "Black Gram": 5550, "Green Gram": 4820, "Potato": 2350, "Onion": 2550, "Tomato": 1720, "Cabbage": 1750, "Cauliflower": 1520, "Spinach": 1280, "Carrot": 1950, "Brinjal": 1820, "Peas": 1980, "Banana": 3050, "Mango": 5450, "Apple": 9100, "Orange": 4450, "Grapes": 6100, "Papaya": 3220, "Guava": 4050, "Pineapple": 4950, "Groundnut": 6050, "Mustard": 5350, "Soybean": 4650, "Sesame": 6550, "Sunflower": 5250, "Sugarcane": 3750, "Cotton": 5650, "Jute": 4550, "Tobacco": 8450 }
+]
+}

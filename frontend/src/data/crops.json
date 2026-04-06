@@ -1,0 +1,1353 @@
+[
+  {
+    "id": 1,
+    "name": "Rice",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "Staple food crop requiring abundant water. Grows well in alluvial soil with good drainage."
+  },
+  {
+    "id": 2,
+    "name": "Wheat",
+    "category": "Cereals",
+    "season": "Rabi",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "Major rabi crop that requires moderate water and cool climate during growth period."
+  },
+  {
+    "id": 3,
+    "name": "Maize",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "80-110 days",
+    "expectedProfitRange": "₹18,000 - ₹30,000 per acre",
+    "briefDesc": "Versatile crop used for food, feed and industrial purposes. Requires well-drained soil."
+  },
+  {
+    "id": 4,
+    "name": "Bajra (Pearl Millet)",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "75-90 days",
+    "expectedProfitRange": "₹15,000 - ₹25,000 per acre",
+    "briefDesc": "Drought-resistant crop suitable for arid and semi-arid regions with minimal rainfall."
+  },
+  {
+    "id": 5,
+    "name": "Jowar (Sorghum)",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹15,000 - ₹28,000 per acre",
+    "briefDesc": "Heat and drought tolerant crop that grows well in black cotton soil."
+  },
+  {
+    "id": 6,
+    "name": "Barley",
+    "category": "Cereals",
+    "season": "Rabi",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹18,000 - ₹30,000 per acre",
+    "briefDesc": "Hardy crop that can grow in saline and alkaline soils with limited water availability."
+  },
+  {
+    "id": 7,
+    "name": "Chickpea (Bengal Gram)",
+    "category": "Pulses",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹25,000 - ₹45,000 per acre",
+    "briefDesc": "Important pulse crop that improves soil fertility through nitrogen fixation."
+  },
+  {
+    "id": 8,
+    "name": "Pigeon Pea (Arhar/Tur)",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "150-270 days",
+    "expectedProfitRange": "₹30,000 - ₹50,000 per acre",
+    "briefDesc": "Deep-rooted pulse crop that can withstand drought conditions and improves soil structure."
+  },
+  {
+    "id": 9,
+    "name": "Green Gram (Moong)",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "60-75 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "Short-duration pulse crop suitable for crop rotation and intercropping systems."
+  },
+  {
+    "id": 10,
+    "name": "Black Gram (Urad)",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "70-90 days",
+    "expectedProfitRange": "₹22,000 - ₹38,000 per acre",
+    "briefDesc": "Nitrogen-fixing pulse crop that improves soil fertility and requires moderate rainfall."
+  },
+  {
+    "id": 11,
+    "name": "Lentil (Masoor)",
+    "category": "Pulses",
+    "season": "Rabi",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "Cool-season pulse crop that grows well in well-drained loamy soils."
+  },
+  {
+    "id": 12,
+    "name": "Groundnut",
+    "category": "Oilseeds",
+    "season": "Kharif",
+    "duration": "100-130 days",
+    "expectedProfitRange": "₹35,000 - ₹60,000 per acre",
+    "briefDesc": "Important oilseed and food crop that requires well-drained sandy loam soil."
+  },
+  {
+    "id": 13,
+    "name": "Mustard",
+    "category": "Oilseeds",
+    "season": "Rabi",
+    "duration": "110-140 days",
+    "expectedProfitRange": "₹20,000 - ₹40,000 per acre",
+    "briefDesc": "Cold-tolerant oilseed crop that requires well-drained fertile soil."
+  },
+  {
+    "id": 14,
+    "name": "Soybean",
+    "category": "Oilseeds",
+    "season": "Kharif",
+    "duration": "85-110 days",
+    "expectedProfitRange": "₹25,000 - ₹45,000 per acre",
+    "briefDesc": "Protein-rich oilseed crop that improves soil fertility through nitrogen fixation."
+  },
+  {
+    "id": 15,
+    "name": "Sunflower",
+    "category": "Oilseeds",
+    "season": "Rabi",
+    "duration": "90-110 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "Drought-tolerant oilseed crop with deep root system suitable for various soil types."
+  },
+  {
+    "id": 16,
+    "name": "Sesame (Til)",
+    "category": "Oilseeds",
+    "season": "Kharif",
+    "duration": "80-100 days",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "Drought-resistant oilseed crop that requires well-drained soil and moderate rainfall."
+  },
+  {
+    "id": 17,
+    "name": "Cotton",
+    "category": "Fiber Crops",
+    "season": "Kharif",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "Important cash crop that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 18,
+    "name": "Jute",
+    "category": "Fiber Crops",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹30,000 - ₹50,000 per acre",
+    "briefDesc": "Fiber crop that requires high humidity, high temperature and abundant rainfall."
+  },
+  {
+    "id": 19,
+    "name": "Sugarcane",
+    "category": "Cash Crops",
+    "season": "Zaid",
+    "duration": "300-360 days",
+    "expectedProfitRange": "₹80,000 - ₹150,000 per acre",
+    "briefDesc": "Long-duration crop that requires fertile soil, warm climate and abundant water."
+  },
+  {
+    "id": 20,
+    "name": "Potato",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "75-120 days",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Cool-season vegetable crop that requires well-drained loamy soil rich in organic matter."
+  },
+  {
+    "id": 21,
+    "name": "Tomato",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "High-value vegetable crop that requires well-drained soil and moderate temperature."
+  },
+  {
+    "id": 22,
+    "name": "Onion",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "130-150 days",
+    "expectedProfitRange": "₹70,000 - ₹150,000 per acre",
+    "briefDesc": "Important vegetable crop that requires well-drained soil and cool climate during growth."
+  },
+  {
+    "id": 23,
+    "name": "Cauliflower",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "85-120 days",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Cool-season vegetable crop that requires fertile soil rich in organic matter."
+  },
+  {
+    "id": 24,
+    "name": "Cabbage",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹45,000 - ₹90,000 per acre",
+    "briefDesc": "Cool-season vegetable crop that requires fertile soil and adequate moisture."
+  },
+  {
+    "id": 25,
+    "name": "Brinjal (Eggplant)",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "100-150 days",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained fertile soil."
+  },
+  {
+    "id": 26,
+    "name": "Okra (Lady's Finger)",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "50-65 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 27,
+    "name": "Cucumber",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "45-60 days",
+    "expectedProfitRange": "₹45,000 - ₹90,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 28,
+    "name": "Bitter Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 29,
+    "name": "Bottle Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹45,000 - ₹90,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 30,
+    "name": "Pumpkin",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 31,
+    "name": "Watermelon",
+    "category": "Fruits",
+    "season": "Zaid",
+    "duration": "80-110 days",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "Warm-season fruit crop that requires sandy loam soil and abundant sunlight."
+  },
+  {
+    "id": 32,
+    "name": "Muskmelon",
+    "category": "Fruits",
+    "season": "Zaid",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹55,000 - ₹110,000 per acre",
+    "briefDesc": "Warm-season fruit crop that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 33,
+    "name": "Mango",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "4-5 years (first harvest)",
+    "expectedProfitRange": "₹100,000 - ₹300,000 per acre",
+    "briefDesc": "King of fruits that requires deep, well-drained soil and tropical climate."
+  },
+  {
+    "id": 34,
+    "name": "Banana",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "12-15 months",
+    "expectedProfitRange": "₹150,000 - ₹350,000 per acre",
+    "briefDesc": "Tropical fruit crop that requires deep, rich soil and abundant water and sunlight."
+  },
+  {
+    "id": 35,
+    "name": "Papaya",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "9-12 months",
+    "expectedProfitRange": "₹120,000 - ₹250,000 per acre",
+    "briefDesc": "Fast-growing tropical fruit crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 36,
+    "name": "Guava",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "3 years (first harvest)",
+    "expectedProfitRange": "₹80,000 - ₹200,000 per acre",
+    "briefDesc": "Hardy fruit crop that can grow in various soil types but prefers well-drained soil."
+  },
+  {
+    "id": 37,
+    "name": "Pomegranate",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "2-3 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Drought-resistant fruit crop that requires well-drained soil and hot, dry climate."
+  },
+  {
+    "id": 38,
+    "name": "Grapes",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "2 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Fruit crop that requires well-drained soil, adequate sunlight and proper trellising."
+  },
+  {
+    "id": 39,
+    "name": "Apple",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "4-5 years (first harvest)",
+    "expectedProfitRange": "₹300,000 - ₹600,000 per acre",
+    "briefDesc": "Temperate fruit crop that requires cool climate and well-drained soil."
+  },
+  {
+    "id": 40,
+    "name": "Strawberry",
+    "category": "Fruits",
+    "season": "Rabi",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "High-value fruit crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 41,
+    "name": "Turmeric",
+    "category": "Spices",
+    "season": "Kharif",
+    "duration": "210-240 days",
+    "expectedProfitRange": "₹80,000 - ₹150,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained loamy soil rich in organic matter."
+  },
+  {
+    "id": 42,
+    "name": "Ginger",
+    "category": "Spices",
+    "season": "Kharif",
+    "duration": "210-240 days",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil rich in organic matter and partial shade."
+  },
+  {
+    "id": 43,
+    "name": "Chilli",
+    "category": "Spices",
+    "season": "Kharif",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹70,000 - ₹150,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 44,
+    "name": "Coriander",
+    "category": "Spices",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Herb and spice crop that requires well-drained soil and cool climate."
+  },
+  {
+    "id": 45,
+    "name": "Cumin",
+    "category": "Spices",
+    "season": "Rabi",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil and cool, dry climate."
+  },
+  {
+    "id": 46,
+    "name": "Fenugreek (Methi)",
+    "category": "Spices",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹35,000 - ₹70,000 per acre",
+    "briefDesc": "Herb and spice crop that requires well-drained soil and cool climate."
+  },
+  {
+    "id": 47,
+    "name": "Black Pepper",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil, high rainfall and shade."
+  },
+  {
+    "id": 48,
+    "name": "Cardamom",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "3 years (first harvest)",
+    "expectedProfitRange": "₹300,000 - ₹600,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil, high rainfall and partial shade."
+  },
+  {
+    "id": 49,
+    "name": "Clove",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "6-8 years (first harvest)",
+    "expectedProfitRange": "₹250,000 - ₹500,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil, high rainfall and tropical climate."
+  },
+  {
+    "id": 50,
+    "name": "Cinnamon",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Spice crop that requires well-drained soil, high rainfall and tropical climate."
+  },
+  {
+    "id": 51,
+    "name": "Rose",
+    "category": "Flowers",
+    "season": "Perennial",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Ornamental flower crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 52,
+    "name": "Marigold",
+    "category": "Flowers",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹80,000 - ₹150,000 per acre",
+    "briefDesc": "Hardy flower crop that can grow in various soil types and climatic conditions."
+  },
+  {
+    "id": 53,
+    "name": "Jasmine",
+    "category": "Flowers",
+    "season": "Perennial",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Fragrant flower crop that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 54,
+    "name": "Chrysanthemum",
+    "category": "Flowers",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre",
+    "briefDesc": "Flower crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 55,
+    "name": "Gladiolus",
+    "category": "Flowers",
+    "season": "Rabi",
+    "duration": "70-90 days",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Cut flower crop that requires well-drained soil and cool climate."
+  },
+  {
+    "id": 56,
+    "name": "Ragi (Finger Millet)",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹15,000 - ₹25,000 per acre",
+    "briefDesc": "Drought-resistant cereal crop that can grow in poor soil conditions."
+  },
+  {
+    "id": 57,
+    "name": "Foxtail Millet",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "80-90 days",
+    "expectedProfitRange": "₹12,000 - ₹20,000 per acre",
+    "briefDesc": "Drought-resistant cereal crop that requires minimal inputs."
+  },
+  {
+    "id": 58,
+    "name": "Kodo Millet",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹12,000 - ₹22,000 per acre",
+    "briefDesc": "Hardy cereal crop that can grow in poor soil conditions with minimal rainfall."
+  },
+  {
+    "id": 59,
+    "name": "Proso Millet",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "60-90 days",
+    "expectedProfitRange": "₹15,000 - ₹25,000 per acre",
+    "briefDesc": "Short-duration cereal crop that requires minimal water and inputs."
+  },
+  {
+    "id": 60,
+    "name": "Little Millet",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "70-80 days",
+    "expectedProfitRange": "₹12,000 - ₹20,000 per acre",
+    "briefDesc": "Drought-resistant cereal crop that can grow in marginal lands."
+  },
+  {
+    "id": 61,
+    "name": "Cowpea",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "75-90 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "Drought-tolerant pulse crop that improves soil fertility through nitrogen fixation."
+  },
+  {
+    "id": 62,
+    "name": "Moth Bean",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "75-90 days",
+    "expectedProfitRange": "₹18,000 - ₹30,000 per acre",
+    "briefDesc": "Drought-resistant pulse crop suitable for arid and semi-arid regions."
+  },
+  {
+    "id": 63,
+    "name": "Horse Gram",
+    "category": "Pulses",
+    "season": "Rabi",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹15,000 - ₹25,000 per acre",
+    "briefDesc": "Hardy pulse crop that can grow in poor soil conditions with minimal inputs."
+  },
+  {
+    "id": 64,
+    "name": "Field Pea",
+    "category": "Pulses",
+    "season": "Rabi",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "Cool-season pulse crop that improves soil fertility through nitrogen fixation."
+  },
+  {
+    "id": 65,
+    "name": "Rajma (Kidney Bean)",
+    "category": "Pulses",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹30,000 - ₹50,000 per acre",
+    "briefDesc": "Pulse crop that requires well-drained soil and moderate rainfall."
+  },
+  {
+    "id": 66,
+    "name": "Safflower",
+    "category": "Oilseeds",
+    "season": "Rabi",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹15,000 - ₹30,000 per acre",
+    "briefDesc": "Drought-tolerant oilseed crop that can grow in poor soil conditions."
+  },
+  {
+    "id": 67,
+    "name": "Linseed",
+    "category": "Oilseeds",
+    "season": "Rabi",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹18,000 - ₹35,000 per acre",
+    "briefDesc": "Cool-season oilseed crop that requires well-drained soil."
+  },
+  {
+    "id": 68,
+    "name": "Castor",
+    "category": "Oilseeds",
+    "season": "Kharif",
+    "duration": "150-270 days",
+    "expectedProfitRange": "₹25,000 - ₹45,000 per acre",
+    "briefDesc": "Drought-tolerant oilseed crop that can grow in various soil types."
+  },
+  {
+    "id": 69,
+    "name": "Niger",
+    "category": "Oilseeds",
+    "season": "Kharif",
+    "duration": "80-100 days",
+    "expectedProfitRange": "₹15,000 - ₹25,000 per acre",
+    "briefDesc": "Oilseed crop that can grow in poor soil conditions with minimal inputs."
+  },
+  {
+    "id": 70,
+    "name": "Coconut",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "6-7 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Tropical plantation crop that requires well-drained soil and coastal climate."
+  },
+  {
+    "id": 71,
+    "name": "Arecanut",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "5-6 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Tropical plantation crop that requires well-drained soil and high rainfall."
+  },
+  {
+    "id": 72,
+    "name": "Coffee",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹350,000 per acre",
+    "briefDesc": "Plantation crop that requires well-drained soil, high rainfall and shade."
+  },
+  {
+    "id": 73,
+    "name": "Tea",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "3-5 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "Plantation crop that requires well-drained acidic soil and cool, humid climate."
+  },
+  {
+    "id": 74,
+    "name": "Rubber",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "7-8 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Plantation crop that requires well-drained soil, high rainfall and tropical climate."
+  },
+  {
+    "id": 75,
+    "name": "Carrot",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "90-110 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Root vegetable crop that requires deep, loose, well-drained soil."
+  },
+  {
+    "id": 76,
+    "name": "Radish",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "25-45 days",
+    "expectedProfitRange": "₹30,000 - ₹60,000 per acre",
+    "briefDesc": "Fast-growing root vegetable crop that requires loose, well-drained soil."
+  },
+  {
+    "id": 77,
+    "name": "Beetroot",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "60-80 days",
+    "expectedProfitRange": "₹35,000 - ₹70,000 per acre",
+    "briefDesc": "Root vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 78,
+    "name": "Spinach",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "30-45 days",
+    "expectedProfitRange": "₹30,000 - ₹60,000 per acre",
+    "briefDesc": "Leafy vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 79,
+    "name": "Fenugreek (Vegetable)",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "30-40 days",
+    "expectedProfitRange": "₹25,000 - ₹50,000 per acre",
+    "briefDesc": "Leafy vegetable crop that requires well-drained soil and cool climate."
+  },
+  {
+    "id": 80,
+    "name": "Coriander (Vegetable)",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "30-40 days",
+    "expectedProfitRange": "₹25,000 - ₹50,000 per acre",
+    "briefDesc": "Leafy herb crop that requires well-drained soil and cool climate."
+  },
+  {
+    "id": 81,
+    "name": "Peas",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "60-90 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Cool-season vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 82,
+    "name": "French Beans",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "45-60 days",
+    "expectedProfitRange": "₹45,000 - ₹90,000 per acre",
+    "briefDesc": "Vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 83,
+    "name": "Cluster Beans",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹35,000 - ₹70,000 per acre",
+    "briefDesc": "Drought-tolerant vegetable crop that can grow in various soil types."
+  },
+  {
+    "id": 84,
+    "name": "Ridge Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 85,
+    "name": "Snake Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹45,000 - ₹90,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 86,
+    "name": "Pointed Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 87,
+    "name": "Ash Gourd",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Warm-season vegetable crop that requires well-drained soil and trellising support."
+  },
+  {
+    "id": 88,
+    "name": "Capsicum",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "Vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 89,
+    "name": "Garlic",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "130-150 days",
+    "expectedProfitRange": "₹70,000 - ₹140,000 per acre",
+    "briefDesc": "Cool-season vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 90,
+    "name": "Sweet Potato",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Root vegetable crop that requires well-drained sandy loam soil."
+  },
+  {
+    "id": 91,
+    "name": "Colocasia (Arbi)",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹35,000 - ₹70,000 per acre",
+    "briefDesc": "Root vegetable crop that requires moist soil and partial shade."
+  },
+  {
+    "id": 92,
+    "name": "Elephant Foot Yam",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "270-300 days",
+    "expectedProfitRange": "₹80,000 - ₹160,000 per acre",
+    "briefDesc": "Root vegetable crop that requires well-drained soil rich in organic matter."
+  },
+  {
+    "id": 93,
+    "name": "Drumstick",
+    "category": "Vegetables",
+    "season": "Perennial",
+    "duration": "8-12 months (first harvest)",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "Fast-growing vegetable tree that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 94,
+    "name": "Curry Leaf",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹50,000 - ₹100,000 per acre",
+    "briefDesc": "Aromatic herb tree that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 95,
+    "name": "Lemongrass",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "6-8 months (first harvest)",
+    "expectedProfitRange": "₹40,000 - ₹80,000 per acre",
+    "briefDesc": "Aromatic grass that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 96,
+    "name": "Mint",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "2-3 months (first harvest)",
+    "expectedProfitRange": "₹30,000 - ₹60,000 per acre",
+    "briefDesc": "Aromatic herb that requires moist soil and partial shade."
+  },
+  {
+    "id": 97,
+    "name": "Tulsi (Holy Basil)",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "2-3 months (first harvest)",
+    "expectedProfitRange": "₹25,000 - ₹50,000 per acre",
+    "briefDesc": "Aromatic herb that requires well-drained soil and warm climate."
+  },
+  {
+    "id": 98,
+    "name": "Aloe Vera",
+    "category": "Medicinal",
+    "season": "Perennial",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "Medicinal plant that requires well-drained sandy soil and warm climate."
+  },
+  {
+    "id": 99,
+    "name": "Ashwagandha",
+    "category": "Medicinal",
+    "season": "Rabi",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹70,000 - ₹140,000 per acre",
+    "briefDesc": "Medicinal plant that requires well-drained sandy loam soil and dry climate."
+  },
+  {
+    "id": 100,
+    "name": "Shatavari",
+    "category": "Medicinal",
+    "season": "Kharif",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹80,000 - ₹160,000 per acre",
+    "briefDesc": "Medicinal plant that requires well-drained sandy loam soil and partial shade."
+  },
+  {
+    "id": 101,
+    "name": "Berseem",
+    "category": "Fodder Crops",
+    "season": "Rabi",
+    "duration": "150-180 days (multiple cuttings)",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "Highly nutritious fodder crop for livestock, known as the 'King of Forages'. Requires cool climate and regular irrigation."
+  },
+  {
+    "id": 102,
+    "name": "Lucerne (Alfalfa)",
+    "category": "Fodder Crops",
+    "season": "Perennial",
+    "duration": "3-5 years",
+    "expectedProfitRange": "₹40,000 - ₹60,000 per acre per year",
+    "briefDesc": "Deep-rooted, drought-resistant perennial fodder crop providing high-quality hay for animals."
+  },
+  {
+    "id": 103,
+    "name": "Oats (Fodder)",
+    "category": "Fodder Crops",
+    "season": "Rabi",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "Fast-growing winter fodder, excellent for silage and hay. Thrives in cool, moist conditions."
+  },
+  {
+    "id": 104,
+    "name": "Napier Grass (Elephant Grass)",
+    "category": "Fodder Crops",
+    "season": "Perennial",
+    "duration": "3-5 years",
+    "expectedProfitRange": "₹50,000 - ₹80,000 per acre per year",
+    "briefDesc": "High-yielding tropical grass used for fodder. Propagated through stems and provides multiple cuts a year."
+  },
+  {
+    "id": 105,
+    "name": "Dhaincha (Sesbania)",
+    "category": "Green Manure",
+    "season": "Kharif",
+    "duration": "50-60 days",
+    "expectedProfitRange": "N/A (Improves soil health)",
+    "briefDesc": "Quick-growing green manure crop that improves soil nitrogen and organic matter before planting main crops like rice."
+  },
+  {
+    "id": 106,
+    "name": "Sunn Hemp",
+    "category": "Green Manure",
+    "season": "Kharif",
+    "duration": "60-90 days",
+    "expectedProfitRange": "N/A (Suppresses weeds & nematodes)",
+    "briefDesc": "A legume used as a cover crop to fix nitrogen, add organic matter, and control soil erosion."
+  },
+  {
+    "id": 107,
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹80,000 - ₹150,000 per acre",
+    "briefDesc": "High-value cool-season vegetable. Requires fertile, well-drained soil and consistent moisture."
+  },
+  {
+    "id": 108,
+    "name": "Lettuce",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "45-60 days",
+    "expectedProfitRange": "₹70,000 - ₹130,000 per acre",
+    "briefDesc": "Fast-growing leafy vegetable popular in salads. Prefers cool weather and well-drained, humus-rich soil."
+  },
+  {
+    "id": 109,
+    "name": "Bell Pepper (Yellow/Red)",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "100-140 days",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre",
+    "briefDesc": "High-demand cash crop. Requires controlled environment like polyhouse for optimal growth and color development."
+  },
+  {
+    "id": 110,
+    "name": "Zucchini",
+    "category": "Vegetables",
+    "season": "Zaid",
+    "duration": "50-70 days",
+    "expectedProfitRange": "₹60,000 - ₹110,000 per acre",
+    "briefDesc": "A type of summer squash that grows quickly and produces prolifically. Requires warm weather and fertile soil."
+  },
+  {
+    "id": 111,
+    "name": "Sweet Corn",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "70-90 days",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "A variety of maize with high sugar content. Harvested at an immature stage for direct consumption."
+  },
+  {
+    "id": 112,
+    "name": "Baby Corn",
+    "category": "Vegetables",
+    "season": "Kharif",
+    "duration": "45-55 days",
+    "expectedProfitRange": "₹50,000 - ₹90,000 per acre",
+    "briefDesc": "Harvested from regular corn plants before pollination. A short-duration, high-value crop."
+  },
+  {
+    "id": 113,
+    "name": "Mushroom (Oyster)",
+    "category": "Vegetables",
+    "season": "Perennial (Indoor)",
+    "duration": "30-45 days per cycle",
+    "expectedProfitRange": "₹200,000 - ₹500,000 per acre (equivalent area)",
+    "briefDesc": "Cultivated indoors on agricultural waste like paddy straw. Requires controlled temperature and humidity."
+  },
+  {
+    "id": 114,
+    "name": "Asparagus",
+    "category": "Vegetables",
+    "season": "Perennial",
+    "duration": "2-3 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "A high-value perennial vegetable. The young shoots (spears) are harvested. Requires well-drained soil."
+  },
+  {
+    "id": 115,
+    "name": "Litchi",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "5-7 years (first harvest)",
+    "expectedProfitRange": "₹120,000 - ₹250,000 per acre",
+    "briefDesc": "A subtropical fruit that requires a specific climate with a cool, dry winter and a hot summer for fruiting."
+  },
+  {
+    "id": 116,
+    "name": "Jackfruit",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹80,000 - ₹180,000 per acre",
+    "briefDesc": "A large, versatile fruit. The tree is hardy and grows well in tropical and subtropical climates."
+  },
+  {
+    "id": 117,
+    "name": "Amla (Indian Gooseberry)",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "4-5 years (first harvest)",
+    "expectedProfitRange": "₹70,000 - ₹150,000 per acre",
+    "briefDesc": "A hardy, drought-tolerant tree known for its highly nutritious, vitamin C-rich fruits."
+  },
+  {
+    "id": 118,
+    "name": "Fig (Anjeer)",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "2-3 years (first harvest)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "Grows well in arid and semi-arid conditions. Requires well-drained soil and protection from frost."
+  },
+  {
+    "id": 119,
+    "name": "Custard Apple",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹90,000 - ₹180,000 per acre",
+    "briefDesc": "Drought-tolerant fruit tree suitable for wastelands. Requires a hot, dry climate."
+  },
+  {
+    "id": 120,
+    "name": "Dragon Fruit",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "18-24 months (first harvest)",
+    "expectedProfitRange": "₹250,000 - ₹500,000 per acre",
+    "briefDesc": "A high-value cactus fruit that requires minimal water and grows well in warm climates with support structures."
+  },
+  {
+    "id": 121,
+    "name": "Sapota (Chikoo)",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹80,000 - ₹160,000 per acre",
+    "briefDesc": "A hardy tropical fruit tree that can be grown in a variety of soil conditions."
+  },
+  {
+    "id": 122,
+    "name": "Lime / Lemon",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre",
+    "briefDesc": "Citrus fruit trees that produce almost year-round. Require well-drained soil and protection from frost."
+  },
+  {
+    "id": 123,
+    "name": "Nutmeg",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "7-9 years (first harvest)",
+    "expectedProfitRange": "₹200,000 - ₹400,000 per acre",
+    "briefDesc": "A tropical evergreen tree that produces two spices: nutmeg (from its seed) and mace (from the seed covering)."
+  },
+  {
+    "id": 124,
+    "name": "Fennel (Saunf)",
+    "category": "Spices",
+    "season": "Rabi",
+    "duration": "150-180 days",
+    "expectedProfitRange": "₹50,000 - ₹90,000 per acre",
+    "briefDesc": "A fragrant spice crop grown for its seeds. Requires a cool, dry climate for good seed quality."
+  },
+  {
+    "id": 125,
+    "name": "Basil (Tulsi)",
+    "category": "Medicinal",
+    "season": "Perennial",
+    "duration": "90-120 days (first harvest)",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "Aromatic herb with medicinal and religious significance. Easy to grow in a variety of climates."
+  },
+  {
+    "id": 126,
+    "name": "Tuberose",
+    "category": "Flowers",
+    "season": "Perennial",
+    "duration": "90-120 days (first flowering)",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre",
+    "briefDesc": "A popular cut flower known for its long-lasting, fragrant white blossoms. Thrives in sunny locations."
+  },
+  {
+    "id": 127,
+    "name": "Carnation",
+    "category": "Flowers",
+    "season": "Perennial (Polyhouse)",
+    "duration": "120-150 days (first harvest)",
+    "expectedProfitRange": "₹300,000 - ₹600,000 per acre",
+    "briefDesc": "A high-demand cut flower grown under controlled conditions. Requires precise temperature and light management."
+  },
+  {
+    "id": 128,
+    "name": "Anthurium",
+    "category": "Flowers",
+    "season": "Perennial (Shade Net)",
+    "duration": "1-2 years (first harvest)",
+    "expectedProfitRange": "₹400,000 - ₹800,000 per acre",
+    "briefDesc": "An exotic flower with a long vase life. Requires high humidity, shade, and well-aerated growing media."
+  },
+  {
+    "id": 129,
+    "name": "Quinoa",
+    "category": "Cereals",
+    "season": "Rabi",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "A pseudocereal with high protein content, gaining popularity as a health food. Tolerant to saline soils."
+  },
+  {
+    "id": 130,
+    "name": "Chia Seeds",
+    "category": "Oilseeds",
+    "season": "Rabi",
+    "duration": "100-120 days",
+    "expectedProfitRange": "₹60,000 - ₹100,000 per acre",
+    "briefDesc": "A 'superfood' crop grown for its seeds, rich in omega-3 fatty acids. Requires minimal water."
+  },
+  {
+    "id": 131,
+    "name": "Isabgol (Psyllium Husk)",
+    "category": "Medicinal",
+    "season": "Rabi",
+    "duration": "110-130 days",
+    "expectedProfitRange": "₹50,000 - ₹90,000 per acre",
+    "briefDesc": "Grown for its husk, which has high medicinal value. Requires cool, dry weather and light soil."
+  },
+  {
+    "id": 132,
+    "name": "Stevia",
+    "category": "Medicinal",
+    "season": "Perennial",
+    "duration": "4-5 months (first harvest)",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre",
+    "briefDesc": "A natural, zero-calorie sweetener. The leaves are harvested multiple times a year."
+  },
+  {
+    "id": 133,
+    "name": "Moringa (Drumstick Tree)",
+    "category": "Vegetables",
+    "season": "Perennial",
+    "duration": "8-12 months (first harvest)",
+    "expectedProfitRange": "₹80,000 - ₹150,000 per acre",
+    "briefDesc": "Fast-growing, drought-resistant tree. Its leaves, pods, and flowers are all edible and highly nutritious."
+  },
+  {
+    "id": 134,
+    "name": "Indigo",
+    "category": "Dye Crops",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹30,000 - ₹50,000 per acre",
+    "briefDesc": "A plant used to produce natural blue dye. It also acts as a legume, fixing nitrogen in the soil."
+  },
+  {
+    "id": 135,
+    "name": "Bamboo",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "4-5 years (first harvest)",
+    "expectedProfitRange": "₹100,000 - ₹250,000 per acre",
+    "briefDesc": "A versatile and fast-growing grass used in construction, paper, and food industries. Helps in soil conservation."
+  },
+  {
+    "id": 136,
+    "name": "Sandalwood",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "15-20 years (harvest)",
+    "expectedProfitRange": "Very high (long-term investment)",
+    "briefDesc": "A highly valuable aromatic tree. It is a semi-parasitic plant and requires a host tree for initial growth."
+  },
+  {
+    "id": 137,
+    "name": "Mustard Greens (Sarson)",
+    "category": "Vegetables",
+    "season": "Rabi",
+    "duration": "30-50 days",
+    "expectedProfitRange": "₹30,000 - ₹50,000 per acre",
+    "briefDesc": "Leafy green vegetable with a pungent flavor. Grown in cool weather for its tender leaves."
+  },
+  {
+    "id": 138,
+    "name": "Tinda (Apple Gourd)",
+    "category": "Vegetables",
+    "season": "Zaid",
+    "duration": "60-75 days",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "A summer vegetable that grows on a vine. Prefers sandy soil and hot, dry climate."
+  },
+  {
+    "id": 139,
+    "name": "Phalsa",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "2-3 years (first harvest)",
+    "expectedProfitRange": "₹70,000 - ₹130,000 per acre",
+    "briefDesc": "A hardy, drought-tolerant shrub that produces small, berry-like fruits in summer."
+  },
+  {
+    "id": 140,
+    "name": "Jamun (Black Plum)",
+    "category": "Fruits",
+    "season": "Perennial",
+    "duration": "5-7 years (first harvest)",
+    "expectedProfitRange": "₹60,000 - ₹120,000 per acre",
+    "briefDesc": "A hardy, evergreen tropical tree that produces nutritious fruits. Also grown as a windbreak."
+  },
+  {
+    "id": 141,
+    "name": "Amaranth (Grain)",
+    "category": "Cereals",
+    "season": "Kharif",
+    "duration": "90-120 days",
+    "expectedProfitRange": "₹25,000 - ₹40,000 per acre",
+    "briefDesc": "A pseudocereal grown for its protein-rich seeds. Drought-tolerant and adaptable to various soils."
+  },
+  {
+    "id": 142,
+    "name": "Buckwheat",
+    "category": "Cereals",
+    "season": "Rabi",
+    "duration": "70-80 days",
+    "expectedProfitRange": "₹20,000 - ₹35,000 per acre",
+    "briefDesc": "A fast-growing cover crop and pseudocereal. Helps in suppressing weeds and attracting beneficial insects."
+  },
+  {
+    "id": 143,
+    "name": "Saffron",
+    "category": "Spices",
+    "season": "Rabi",
+    "duration": "Perennial (corms)",
+    "expectedProfitRange": "₹500,000 - ₹1,000,000 per acre (highly variable)",
+    "briefDesc": "The world's most expensive spice by weight. Requires a specific cool, dry climate and is extremely labor-intensive."
+  },
+  {
+    "id": 144,
+    "name": "Vanilla",
+    "category": "Spices",
+    "season": "Perennial",
+    "duration": "3-4 years (first harvest)",
+    "expectedProfitRange": "₹400,000 - ₹800,000 per acre",
+    "briefDesc": "A high-value spice derived from orchids. Requires a warm, humid climate with shade and support for the vines."
+  },
+  {
+    "id": 145,
+    "name": "Kalmegh (Green Chiretta)",
+    "category": "Medicinal",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹60,000 - ₹100,000 per acre",
+    "briefDesc": "A bitter medicinal herb used in traditional medicine. Grows well in moist, shady locations."
+  },
+  {
+    "id": 146,
+    "name": "Senna",
+    "category": "Medicinal",
+    "season": "Kharif",
+    "duration": "120-150 days",
+    "expectedProfitRange": "₹40,000 - ₹70,000 per acre",
+    "briefDesc": "A medicinal plant whose leaves and pods are used for their laxative properties. Drought-tolerant."
+  },
+  {
+    "id": 147,
+    "name": "Gerbera",
+    "category": "Flowers",
+    "season": "Perennial (Polyhouse)",
+    "duration": "6-8 months (first harvest)",
+    "expectedProfitRange": "₹350,000 - ₹700,000 per acre",
+    "briefDesc": "A popular decorative cut flower grown in polyhouses for year-round production. Requires well-drained soil."
+  },
+  {
+    "id": 148,
+    "name": "Paddy Straw Mushroom",
+    "category": "Vegetables",
+    "season": "Perennial (Indoor)",
+    "duration": "20-30 days per cycle",
+    "expectedProfitRange": "₹150,000 - ₹300,000 per acre (equivalent area)",
+    "briefDesc": "A fast-growing edible mushroom cultivated on paddy straw. Thrives in high temperatures and humidity."
+  },
+  {
+    "id": 149,
+    "name": "Mulberry",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "6-12 months (for sericulture)",
+    "expectedProfitRange": "₹100,000 - ₹200,000 per acre (from sericulture)",
+    "briefDesc": "Primarily grown for its leaves, which are the sole food source for silkworms in the sericulture industry."
+  },
+  {
+    "id": 150,
+    "name": "Teak",
+    "category": "Plantation Crops",
+    "season": "Perennial",
+    "duration": "20-25 years (harvest)",
+    "expectedProfitRange": "Very high (long-term timber investment)",
+    "briefDesc": "A valuable timber tree known for its durable wood. Requires a long-term investment and grows in well-drained soil."
+  }
+  
+]

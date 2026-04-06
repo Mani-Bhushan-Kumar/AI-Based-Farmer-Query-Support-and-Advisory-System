@@ -1,0 +1,45 @@
+/* Footer Section */
+.footer-section {
+  background-color: #212529; /* Dark background to match header */
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  box-shadow: inset 0px 5px 15px rgba(0, 0, 0, 0.2); /* Subtle inner shadow for depth */
+}
+
+.footer-heading {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #a4f22c; /* Consistent green color for headings */
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 0.25rem 0; /* Add vertical padding for links */
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: #a4f22c;
+  transform: translateX(5px); /* Add a small slide effect on hover */
+}
+
+.social-icons .social-icon {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-right: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons .social-icon:hover {
+  color: #a4f22c;
+  transform: translateY(-3px);
+}

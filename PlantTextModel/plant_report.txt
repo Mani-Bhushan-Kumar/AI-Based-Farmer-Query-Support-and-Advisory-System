@@ -1,0 +1,49 @@
+
+===========================
+PLANT DISEASE REPORT
+===========================
+Date/Time: 2026-02-04 08:37:06.350064
+
+Symptoms:
+red rong spot on tamato plant
+
+Predicted disease:
+Tomato___Mosaic_virus
+
+Confidence:
+34.70%
+
+Solution:
+**Disease Explanation:**
+Tomato Mosaic Virus (ToMV) is a common viral disease that affects tomato plants. It causes small, irregularly shaped lesions or "rings" to appear on the leaves and stems of the plant. These lesions can be yellow, green, or red in color and may not cause immediate harm, but they can lead to stunted growth, reduced fruit production, and even plant death.
+
+**Main Cause:**
+ToMV is primarily spread through aphids, which feed on infected plants and then transmit the virus to healthy ones. The virus can also be spread through contaminated soil, water, or human contact with infected plants.
+
+**How to Prevent:**
+
+1. Monitor your tomato plants regularly for signs of ToMV.
+2. Use physical barriers like fine-mesh screens or row covers to prevent aphids from reaching your plants.
+3. Keep your garden clean and free of debris that can harbor aphids.
+4. Remove any infested or infected plants to prevent the virus from spreading.
+
+**Organic Treatment:**
+1. Spray a mixture of soap and water (1 tablespoon of mild dish soap per 1 quart of water) on the leaves and stems of the plant to help control aphid populations.
+2. Use neem oil, which is toxic to aphids, as a spray or drench treatment.
+3. Introduce natural predators like ladybugs, lacewings, or parasitic wasps to feed on aphids.
+
+**Chemical Treatment (if needed):**
+1. Apply insecticidal soap or pyrethrin-based products to control aphid populations.
+2. Use imidacloprid-based products as a systemic treatment to prevent the virus from spreading.
+
+**Dosage + Frequency:**
+
+* Organic treatments: Repeat every 7-10 days as needed.
+* Chemical treatments: Follow the product label instructions for dosage and frequency.
+
+**Safety Tips:**
+1. Always read and follow the label instructions when using chemical pesticides or fungicides.
+2. Wear protective clothing, including long sleeves, pants, and gloves, when applying treatments to avoid skin contact and inhalation of chemicals.
+3. Apply treatments in a well-ventilated area and avoid spraying during peak sun hours to minimize drift and environmental impact.
+
+Remember, prevention is key! Regular monitoring and early intervention can help prevent the spread of ToMV and other diseases in your tomato plants.

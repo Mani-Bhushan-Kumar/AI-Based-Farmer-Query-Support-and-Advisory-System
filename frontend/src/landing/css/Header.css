@@ -1,0 +1,86 @@
+/* Custom Header Styles */
+.navbar {
+  /* Default state: Transparent background and no shadow */
+  background-color: transparent !important;
+  box-shadow: none !important;
+  transition: all 0.4s ease-in-out;
+  font-family: 'Poppins', sans-serif;
+  padding: 1.2rem 0;
+}
+
+/* Scrolled state: Solid background and shadow */
+.navbar.scrolled {
+  background: linear-gradient(90deg, #1b5e20, #388e3c, #66bb6a);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 0.8rem 0; /* Slightly reduced padding for a "shrink" effect */
+}
+
+/* Brand Name */
+.brand-text {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffeb3b;
+  text-transform: uppercase;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* Logo/Icon */
+.navbar-brand img,
+.navbar-brand span:first-child {
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+/* Navigation Links */
+.nav-links .nav-link {
+  color: #fff !important;
+  margin: 0 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 4px rgba(0,0,0,0.6); /* ✅ ensures visibility on light bg */
+}
+
+.nav-links .nav-link:hover {
+  color: #ffeb3b !important;
+}
+
+.nav-links .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #ffeb3b;
+  left: 0;
+  bottom: -6px;
+  transition: 0.3s;
+}
+
+.nav-links .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Language Selector */
+.lang-select {
+  width: 140px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+/* CTA Button */
+.ask-btn {
+  color: #1b5e20 !important;
+  font-size: 1rem;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.ask-btn:hover {
+  background: #fbc02d !important;
+  transform: scale(1.05);
+}

@@ -1,0 +1,96 @@
+/* About Section */
+.about-section {
+  background-color: #f8f9fa; /* Light gray background */
+  color: #333;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Titles and Subtitles */
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #212529;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+.about-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  height: 4px;
+  width: 50px;
+  background-color: #a4f22c;
+  border-radius: 2px;
+}
+
+.about-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #6c757d;
+}
+
+/* Service Cards */
+.service-card {
+  background-color: #fff;
+  border-radius: 1rem;
+  transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle gradient on cards for professional feel */
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(164,242,44,0) 0%, rgba(164,242,44,0.05) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Card Icons */
+.card-icon {
+  font-size: 3rem;
+  color: #a4f22c;
+  transition: transform 0.4s ease;
+  position: relative;
+  z-index: 2; /* Ensure icon is above the gradient overlay */
+}
+
+.service-card:hover .card-icon {
+  transform: scale(1.1);
+  color: #8cce24; /* Change icon color on hover */
+}
+
+/* Card Title */
+.card-title {
+  font-family: 'Poppins', sans-serif;
+  color: #212529;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2rem;
+  }
+}

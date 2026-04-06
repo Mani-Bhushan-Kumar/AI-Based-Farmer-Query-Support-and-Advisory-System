@@ -1,0 +1,63 @@
+/* CTA Section */
+.cta-section {
+  position: relative;
+  background-color: #f8f9fa; /* Consistent light gray background */
+  padding: 6rem 0; /* Consistent padding with other sections */
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Titles and Subtitles */
+.cta-title {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-weight: 800;
+  color: #212529; /* Darker text for a professional look */
+}
+
+.cta-subtitle {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  color: #5a646e; /* Consistent subtitle color */
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 400;
+}
+
+/* CTA Button */
+.cta-btn {
+  /* Use a vibrant gradient button to make it pop against the light background */
+  background: linear-gradient(to right, #a4f22c, #8cce24);
+  border: none;
+  color: #000;
+  font-weight: 700;
+  padding: 1.2rem 3rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(164, 242, 44, 0.4);
+}
+
+.cta-btn:hover {
+  background: linear-gradient(to right, #8cce24, #a4f22c);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(164, 242, 44, 0.6);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 4rem 0;
+  }
+  .cta-title {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+  .cta-subtitle {
+    font-size: clamp(0.9rem, 3vw, 1.1rem);
+  }
+  .cta-btn {
+    padding: 1rem 2rem;
+    font-size: 0.9rem;
+  }
+}

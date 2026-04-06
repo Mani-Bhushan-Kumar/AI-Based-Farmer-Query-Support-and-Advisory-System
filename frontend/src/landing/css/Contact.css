@@ -1,0 +1,222 @@
+/* Contact Section */
+.contact-section {
+  position: relative;
+  background-color: #f0f4f7;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+/* Background Pattern (Subtle, Animated) */
+.contact-bg-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(#dbe3e8 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+  animation: bgPan 40s linear infinite;
+  z-index: 1;
+}
+
+/* Ensure content stays above the pattern */
+.contact-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Titles and Subtitles */
+.contact-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: #212529;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.75rem;
+}
+
+.contact-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  height: 5px;
+  width: 70px;
+  background-color: #a4f22c;
+  border-radius: 3px;
+}
+
+.contact-intro {
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.8;
+  color: #5a646e;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Card Styling (shared between info and form) */
+.contact-info-card,
+.contact-form-card {
+  background-color: #fff;
+  border-radius: 1.25rem;
+  transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+  padding: 2.5rem !important;
+}
+
+/* FIX: Add position and z-index to the card to place content above the pseudo-element */
+.contact-form-card {
+  position: relative;
+  z-index: 3; /* A higher z-index to ensure it's on top */
+}
+
+
+/* Subtle gradient overlay for cards */
+.contact-info-card::before,
+.contact-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(164,242,44,0.02) 0%, rgba(164,242,44,0.08) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 1.25rem;
+  z-index: -1; /* FIX: Set the pseudo-element z-index to a lower value */
+}
+
+.contact-info-card:hover::before,
+.contact-form-card:hover::before {
+  opacity: 1;
+}
+
+.contact-info-card:hover,
+.contact-form-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Gradient Text for Card Titles */
+.gradient-text {
+  background: linear-gradient(to right, #a4f22c, #8cce24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.8rem;
+}
+
+/* Contact Details */
+.contact-details li {
+  font-size: 1.05rem;
+  color: #495057;
+  display: flex;
+  align-items: center;
+}
+
+.contact-details i {
+  color: #a4f22c;
+  font-size: 1.4rem;
+  min-width: 2rem;
+  text-align: center;
+}
+
+/* Social Media Icons */
+.social-media .social-icon {
+  font-size: 1.8rem;
+  color: #6c757d;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-media .social-icon:hover {
+  color: #a4f22c;
+  transform: translateY(-3px);
+}
+
+/* Form Styling */
+.form-label {
+  font-weight: 600;
+  color: #343a40;
+  margin-bottom: 0.5rem;
+}
+
+.form-control {
+  border-radius: 0.75rem;
+  border: 1px solid #ced4da;
+  padding: 0.85rem 1.2rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #a4f22c;
+  box-shadow: 0 0 0 0.3rem rgba(164, 242, 44, 0.3);
+  background-color: #fefefe;
+}
+
+/* Submit Button */
+.contact-btn {
+  background: linear-gradient(to right, #a4f22c, #8cce24);
+  border: none;
+  color: #000;
+  font-weight: 700;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  box-shadow: 0 8px 25px rgba(164, 242, 44, 0.4);
+}
+
+.contact-btn:hover {
+  background: linear-gradient(to right, #8cce24, #a4f22c);
+  transform: translateY(-7px) scale(1.01);
+  box-shadow: 0 15px 35px rgba(164, 242, 44, 0.7);
+}
+
+.contact-form-card .form-label,
+.contact-form-card .form-control,
+.contact-form-card .form-control::placeholder {
+  color: #303438 !important;  /* Black */
+}
+
+
+/* Animations */
+@keyframes bgPan {
+  from { background-position: 0% 0%; }
+  to { background-position: 100% 100%; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .contact-info-card,
+  .contact-form-card {
+    padding: 2rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: clamp(1.8rem, 7vw, 2.5rem);
+  }
+  .contact-intro {
+    font-size: clamp(0.9rem, 3.5vw, 1rem);
+  }
+  .contact-info-card,
+  .contact-form-card {
+    padding: 1.5rem !important;
+  }
+  .gradient-text {
+    font-size: 1.5rem;
+  }
+}
+

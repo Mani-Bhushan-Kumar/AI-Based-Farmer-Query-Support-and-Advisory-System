@@ -1,0 +1,45 @@
+/* src/ChatbotWidget.css */
+
+/* The main container for the widget */
+.chatbot-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+/* The floating button to toggle the chat */
+.chat-toggle-button {
+  background-color: #1dc67d;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.chat-toggle-button:hover {
+  transform: scale(1.1);
+}
+
+/* The popup window for the chatbot iframe */
+.chat-window {
+  width: 350px;
+  height: 500px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* Ensures the iframe fits within the rounded corners */
+  margin-bottom: 10px; /* Space between window and button */
+  display: flex; /* Helps contain the iframe properly */
+  flex-direction: column;
+}
+
+.chat-window iframe {
+  flex-grow: 1; /* Makes the iframe fill the container */
+  border: none;
+}
